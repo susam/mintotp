@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mintotp"
+version = "0.3.0"
+description = "MinTOTP - Minimal TOTP Generator"
+readme = {file = "README.md", content-type = "text/markdown"}
+authors = [
+    {name = "Susam Pal", email = "susam@susam.in"},
+]
+urls.homepage = "https://github.com/susam/mintotp"
+license = "MIT"
+
+scripts.mintotp = "mintotp:main"
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities",
+]
+keywords = [
+    "2fa",
+    "authenticator",
+    "cryptography",
+    "hmac",
+    "hotp",
+    "otp",
+    "totp",
+]
